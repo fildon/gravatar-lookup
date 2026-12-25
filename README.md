@@ -1,6 +1,6 @@
 # gravatar-lookup
 
-A web interface to lookup a Gravatar. Currently deployed here: [Gravatar Lookup](https://fildon.me/gravatar-lookup)
+A web interface to lookup a Gravatar. Currently deployed here: [Gravatar Lookup](https://rupertmckay.com/gravatar-lookup)
 
 ## Developer Guidance
 
